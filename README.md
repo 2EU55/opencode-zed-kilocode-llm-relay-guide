@@ -29,3 +29,11 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 - Tencent Cloud Overseas Lighthouse Self-Host: https://jvlangai.com/go/tencent-lighthouse
 - Prompt Cache 5m vs 1h Simulator: https://jvlangai.com/tools/cache-roi-calc
 - Official Account Alternative: https://jvlangai.com/gpt-recharge
+
+
+## 2026-12-12 Update: GPT-6.3 Astra ($8/$40) & Dec 15 Gemini 4 Argon (2×) Safe Migration
+
+- **GPT-6.3 Astra (Synced Dec 11, 2026)**: `$8/1M` input · `$40/1M` output (1.05M context). Route routine OpenCode / Zed / Kilo Code edits to `gpt-6.2-sol` (`$2/$10`, -75%), `gemini-4-hydrogen` (`$1.50/$7.50`, -81%), or `minimax-m4` (`$0.80/$3.10`, -91%).
+- **Dec 11 & Dec 15 Cutoff Alert**: `gpt-5` / `o3` are retired (default `gpt-5-mini` → `gpt-6.1-terra` jumps +300% on input), and unpinned `gemini-4-argon` silently routes to `$4/$20` `gemini-4-carbon` on Dec 15.
+- **Live Relay Health (2026-12-12)**: 361 / 776 relays online (46.5%), 413 offline. Verify live green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=opencode_zed_repo&utm_campaign=g1030-18) before recharging.
+- **Zero-Upload EEA Calculators (EN / DE / FR / IT / ES / ZH)**: [GPT-6.3 Astra Pricing](https://2eu55.github.io/ai-api-relay-monitor/gpt-6-3-astra-vs-gpt-6-2-claude-5-5-pricing-2026-en.html) · [Dec 15 Migration Simulator](https://2eu55.github.io/ai-api-relay-monitor/dec15-gemini4-argon-openai-gpt5-migration-2026-en.html) · [10-Second Config Generator](https://jvlangai.com/tools/config-generator?utm_source=opencode_zed_repo&utm_campaign=g1030-18)
