@@ -37,3 +37,8 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 - **Dec 11 & Dec 15 Cutoff Alert**: `gpt-5` / `o3` are retired (default `gpt-5-mini` → `gpt-6.1-terra` jumps +300% on input), and unpinned `gemini-4-argon` silently routes to `$4/$20` `gemini-4-carbon` on Dec 15.
 - **Live Relay Health (2026-12-12)**: 361 / 776 relays online (46.5%), 413 offline. Verify live green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=opencode_zed_repo&utm_campaign=g1030-18) before recharging.
 - **Zero-Upload EEA Calculators (EN / DE / FR / IT / ES / ZH)**: [GPT-6.3 Astra Pricing](https://2eu55.github.io/ai-api-relay-monitor/gpt-6-3-astra-vs-gpt-6-2-claude-5-5-pricing-2026-en.html) · [Dec 15 Migration Simulator](https://2eu55.github.io/ai-api-relay-monitor/dec15-gemini4-argon-openai-gpt5-migration-2026-en.html) · [10-Second Config Generator](https://jvlangai.com/tools/config-generator?utm_source=opencode_zed_repo&utm_campaign=g1030-18)
+
+<!-- WAVE41_SYNC -->
+## 2026-12-12 1M Budget Flagships & Claude 5.2/5.5 vs Gemini 4 Routing
+- Compare **GLM 5.4 ($1.40/$4.40, 60 live relays)**, **MiniMax M4 ($0.80/$3.10, 52 live)**, **Kimi K3.1 Pro ($0.253/$8.10, 102 live)**, and **Qwen4 35B A3B ($0.024/$0.144)**: [Interactive EN/EEA Calculator](https://2eu55.github.io/ai-api-relay-monitor/budget-1m-flagships-glm54-minimaxm4-qwen4-kimi31-2026-en.html)
+- **Claude Opus 5.5 (263 relays) / Sonnet 5.5 (235) / Mythos 5.2 (only 9 relays) vs Gemini 4 Four Tiers**: [Routing Simulator](https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-en.html) · Verify live uptime: https://jvlangai.com/alive
