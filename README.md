@@ -61,3 +61,11 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 ### 2026-12-12 Wave 46: Gemini 4 Argon 72h Cutover & Thinking Signature Audit
 - **Gemini 4 Argon retires 2026-12-15 (72h left)**: switch `gemini-4-argon` to `gemini-4-hydrogen` ($1.5/$7.5, -62.5%) or `qwen4-max` ($1.425/$4.275) before silent auto-routing to `gemini-4-carbon` ($4/$20). [8-Locale Calculator](https://2eu55.github.io/ai-api-relay-monitor/gemini4-argon-72h-sunset-migration-2026-en.html)
 - **GPT-6.3 Astra (12/11)** requires `wire_api = "responses"`; verify Anthropic `thinking.signature` and 10% Prompt Cache billing with our [Zero-Upload Audit Guide](https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-zh.html) and [Live 776-Relay Uptime](https://jvlangai.com/alive).
+
+<!-- WAVE48_SNAPSHOT_START -->
+## 2026-12-12 Live Flagship Telemetry Snapshot (356/776 Relays Online · 45.9%)
+
+- **New Flagships Synced**: GPT-6.3 Astra ($8/$40, 1.05M ctx), GPT-6.2 Sol (93 relays), Claude Opus 5.5 (261 relays), Claude Fable 5.2 (136 relays), Gemini 4 Neon/Carbon/Hydrogen/Argon (Argon retires 2026-12-15 -> auto-routes to 2x Carbon), DeepSeek V4 Pro (166 relays), Kimi K3.1 Pro (102), GLM 5.4 (60), MiniMax M4 (52), Qwen4 Max (37).
+- **Zero-Upload Online Tools**: [Config Generator](https://jvlangai.com/tools/config-generator?utm_source=github_readme_w48&utm_campaign=g1030-20) · [Prompt Cache 10% vs 30% Auditor](https://jvlangai.com/tools/cache-roi-calc?utm_source=github_readme_w48&utm_campaign=g1030-20) · [Live 776-Relay Uptime](https://jvlangai.com/alive?utm_source=github_readme_w48&utm_campaign=g1030-20)
+- **Remote Streamable HTTP MCP**: `https://jvlangai.com/mcp` (read-only, zero key upload) · **Open Dataset (CC-BY-4.0)**: [flagship-18-models-2026-12-12.json](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.json)
+<!-- WAVE48_SNAPSHOT_END -->
