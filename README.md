@@ -42,3 +42,10 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 ## 2026-12-12 1M Budget Flagships & Claude 5.2/5.5 vs Gemini 4 Routing
 - Compare **GLM 5.4 ($1.40/$4.40, 60 live relays)**, **MiniMax M4 ($0.80/$3.10, 52 live)**, **Kimi K3.1 Pro ($0.253/$8.10, 102 live)**, and **Qwen4 35B A3B ($0.024/$0.144)**: [Interactive EN/EEA Calculator](https://2eu55.github.io/ai-api-relay-monitor/budget-1m-flagships-glm54-minimaxm4-qwen4-kimi31-2026-en.html)
 - **Claude Opus 5.5 (263 relays) / Sonnet 5.5 (235) / Mythos 5.2 (only 9 relays) vs Gemini 4 Four Tiers**: [Routing Simulator](https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-en.html) · Verify live uptime: https://jvlangai.com/alive
+
+<!-- WAVE42_BENCHMARK_START -->
+### 2026-12-12 Prompt Caching ROI & 403/429 Failover Datasets (CC-BY-4.0)
+- **Live Survival Telemetry**: 361 / 776 tracked AI API relays online (**46.5%**), 413 offline warning ([live probe](https://jvlangai.com/alive?utm_source=github-readme&utm_medium=oss&utm_campaign=g1030-20)).
+- **Prompt Caching ROI Calculator (EN / DE / FR / IT / ES / SE / CZ / ZH)**: [Interactive EU-9 Calculator](https://2eu55.github.io/ai-api-relay-monitor/prompt-caching-roi-gpt62-claude55-gemini4-2026-en.html) · [Live Cache-Passthrough Audit](https://jvlangai.com/tools/cache-roi-calc?utm_source=github-readme&utm_medium=oss&utm_campaign=g1030-20)
+- **403 / 429 Dual-Active Failover Playbook**: [10s Zero-Error Config Guide](https://2eu55.github.io/ai-api-relay-monitor/api-429-403-failover-gpt62-claude55-gemini4-2026-en.html) · [JSON Dataset](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-prompt-caching-roi-flagships-benchmark.json) · [CSV Failover Matrix](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-coding-agent-failover-429-matrix.csv)
+<!-- WAVE42_BENCHMARK_END -->
