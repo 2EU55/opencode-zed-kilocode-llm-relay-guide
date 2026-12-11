@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>EEA Europe LLM API Cost & GDPR Audit (DE/FR/RO/EN): 19%-25% EU VAT + OpenRouter 5.5% vs MixRoute & Bifrost (2026-12-11)</title>
+<meta name="description" content="EEA developer audit (2026-12-11): 775 LLM relays tracked, only 360 online (46.5%). Compare OpenRouter 5.5% fee + 19%-25% EU VAT (DE/FR/NL/RO/HR) vs MixRoute 0% fee and Frankfurt GDPR self-hosting.">
+<link rel="canonical" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/eea-eu.html">
+<link rel="alternate" hreflang="en-EU" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/eea-eu.html">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/">
+<meta property="og:image" content="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/discover-1200x630.svg">
+<style>
+:root{--bg:#0b1220;--card:#111c33;--line:#233252;--txt:#e2e8f0;--mut:#94a3b8;--pri:#38bdf8;--ok:#34d399;--warn:#f59e0b;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.nav a{color:#cbd5e1;text-decoration:none;background:#172542;padding:5px 12px;border-radius:99px;font-size:13px;border:1px solid var(--line)}
+.nav a.active,.nav a:hover{border-color:var(--pri);color:#fff}
+h1{font-size:28px;line-height:1.3;margin:8px 0 10px;color:#fff}
+.geo-lead{background:#122240;border-left:4px solid var(--ok);padding:14px 16px;border-radius:8px;font-size:15px;color:#f1f5f9;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi{font-size:28px;font-weight:800;color:var(--ok);margin:4px 0}
+.kpi.blue{color:var(--pri)}.kpi.warn{color:var(--warn)}.kpi.bad{color:var(--bad)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+th{background:#162442;color:#f8fafc}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;cursor:pointer;border:1px solid transparent}
+.btn-pri{background:var(--pri);color:#06121f}
+.btn-ok{background:var(--ok);color:#052016}
+.btn-ghost{background:#162442;color:#e2e8f0;border-color:var(--line)}
+pre{background:#09101d;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#cbd5e1}
+.calc-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:12px 0}
+.calc-controls label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.calc-controls input{width:100%;padding:8px;border-radius:6px;border:1px solid var(--line);background:#0b1325;color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tab{padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:#162442;color:#cbd5e1;cursor:pointer;font-weight:600}
+.tab.active{background:var(--pri);color:#06121f;border-color:var(--pri)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer;color:#fff}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+footer a{color:#7dd3fc}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"EEA LLM API Relay Survival & EU VAT Cost Benchmark (2026-12-11)","description":"775 monitored relays (360 online / 46.5%, 413 outage warnings / 53.3%) with DE 19% MwSt, FR 20% TVA, RO 19% TVA, NL 21% BTW, HR 25% PDV cost breakdown.","dateModified":"2026-12-11","url":"https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/eea-eu.html"}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="nav">
+    <a href="./">中文主版</a>
+    <a href="./en.html">Global EN</a>
+    <a class="active" href="./eea-eu.html">EEA 欧洲四语 (DE/FR/RO/EN)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/eu-de.html">← EEA Hub (DE/FR/EN)</a>
+  </div>
+  <h1>EEA / EU Developer Audit (DE · FR · RO · EN): EU VAT (19%–25%) + OpenRouter 5.5% vs MixRoute &amp; Frankfurt GDPR Self-Host</h1>
+  <div class="geo-lead">
+    <strong>2026-12-11 EEA Summary:</strong> Only <strong>360 of 775 monitored LLM relays remain online (46.5%)</strong> while 413 trigger downtime warnings (53.3%). In the EEA, stacking OpenRouter's 5.5% credit fee with <strong>19%–25% EU VAT</strong> (DE 19% MwSt, FR 20% TVA, RO 19% TVA, NL 21% BTW, HR 25% PDV) inflates effective API spend by <strong>25.5%–31.9%</strong>. Always verify live green-light status at <a style="color:#34d399" href="https://jvlangai.com/alive?utm_source=opencode_zed_eea&utm_campaign=g1030-20">jvlangai.com/alive</a> before prepaid top-ups.
+  </div>
+  <div class="cta-row">
+    <a class="btn btn-ok" href="https://jvlangai.com/alive?utm_source=opencode_zed_eea&utm_campaign=g1030-20">Verify 775 Relays Live ↗</a>
+    <a class="btn btn-pri" href="https://jvlangai.com/best/claude-api?utm_source=opencode_zed_eea&utm_campaign=g1030-20">Stable Claude Relays ↗</a>
+    <a class="btn btn-ghost" href="https://jvlangai.com/mcp">Remote Read-Only MCP ↗</a>
+  </div>
+</header>
+
+<section class="grid">
+  <div class="card"><strong>Deutsch (DE · 19% MwSt)</strong><p style="font-size:13px;color:#cbd5e1">775 überwachte LLM-Relays, nur 360 aktiv (46,5 %). OpenRouter (5,5 % Gebühr + 19 % MwSt) verteuert Agent-Code um +25,5 %. DSGVO-Alternative: Self-Hosting (Bifrost/New-API) in Frankfurt oder 0 %-Routing via MixRoute.</p></div>
+  <div class="card"><strong>Français (FR · 20% TVA)</strong><p style="font-size:13px;color:#cbd5e1">Sur 775 relais API suivis le 11/12/2026, seuls 360 sont en ligne (46,5 %). Entre la commission OpenRouter (5,5 %) et la TVA française (20 %), la facture grimpe de +26,6 %. Vérifiez le statut temps réel avant chaque recharge.</p></div>
+  <div class="card"><strong>Română (RO · 19% TVA)</strong><p style="font-size:13px;color:#cbd5e1">Din 775 de proxy-uri LLM monitorizate, doar 360 sunt active (46,5 %) și 413 au alerte de inactivitate. Pentru echipele din România/CEE, OpenCode + Zed cu gateway auto-găzduit GDPR în UE elimină taxa de 5,5 % și riscul de dispariție.</p></div>
+  <div class="card"><strong>English (NL 21% / HR 25% VAT)</strong><p style="font-size:13px;color:#cbd5e1">Anthropic's flat 1M context window eliminates the &gt;200K 2x surcharge, yet unverified proxies still overbill. Use our zero-upload CLI or remote read-only MCP (<code>jvlangai.com/mcp</code>) to audit uptime &amp; cache pass-through.</p></div>
+</section>
+
+<section>
+  <h2>EEA Effective Overhead Table (25 Turns/Day · 80K Context · 80% Cache Hit)</h2>
+  <table>
+    <thead><tr><th>EEA Country / Route</th><th>VAT Rate</th><th>Platform Fee</th><th>Est. Effective Overhead</th><th>GDPR / Data Residency</th></tr></thead>
+    <tbody>
+      <tr><td>Germany (OpenRouter)</td><td>19% MwSt</td><td>5.5%</td><td>+25.5% (~EUR 68/mo)</td><td>US proxy + platform fee</td></tr>
+      <tr><td>France (OpenRouter)</td><td>20% TVA</td><td>5.5%</td><td>+26.6% (~EUR 69/mo)</td><td>US proxy + platform fee</td></tr>
+      <tr><td>Netherlands (OpenRouter)</td><td>21% BTW</td><td>5.5%</td><td>+27.7% (~EUR 70/mo)</td><td>US proxy + platform fee</td></tr>
+      <tr><td>Croatia (OpenRouter)</td><td>25% PDV</td><td>5.5%</td><td>+31.9% (~EUR 72/mo)</td><td>US proxy + platform fee</td></tr>
+      <tr><td>Romania / CEE (MixRoute)</td><td>19% TVA</td><td>0%</td><td>+19.0% (~EUR 64/mo)</td><td>0% markup smart routing</td></tr>
+      <tr><td><strong>Frankfurt Self-Host (Bifrost / New-API)</strong></td><td>VPS ~EUR 4.5</td><td><strong>0%</strong></td><td>Upstream direct + EUR 4.5</td><td><strong>100% EU GDPR residency</strong></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="faq" style="margin-top:20px">
+  <h2>EEA Developer FAQ</h2>
+  <details open><summary>1. Does the remote MCP endpoint store EU user prompts or API keys?</summary><p>No. https://jvlangai.com/mcp is stateless and strictly read-only, serving public aggregated uptime and pricing snapshots with zero personal data or API key ingestion.</p></details>
+  <details><summary>2. How can EU teams audit whether a proxy drops 0.1x Prompt Cache discounts?</summary><p>Inspect <code>cache_read_input_tokens</code> in your local OpenCode or Zed response logs and compare against our offline script <code>scripts/payg-breakeven.mjs</code>.</p></details>
+  <details><summary>3. Why is the relay survival rate only 46.5%?</summary><p>Unfunded third-party proxies frequently lose upstream accounts or shut down without refunding prepaid balances; 413 of 775 tracked endpoints are currently flagged.</p></details>
+  <details><summary>4. Which European regions benefit most from Frankfurt/Helsinki self-hosting?</summary><p>DACH, France, Benelux, Nordics, Romania, and Croatia teams see sub-30ms gateway overhead while keeping proprietary repository keys inside EU jurisdiction.</p></details>
+  <details><summary>5. Where is the live machine-readable uptime feed?</summary><p>Public summary JSON is updated daily at <a style="color:#7dd3fc" href="https://jvlangai.com/alive?utm_source=opencode_zed_eea&utm_campaign=g1030-20">jvlangai.com/alive</a> and via <code>https://jvlangai.com/.well-known/mcp/server.json</code>.</p></details>
+</section>
+
+<footer>
+  Live Audit: <a href="https://jvlangai.com/alive?utm_source=opencode_zed_eea&utm_campaign=g1030-20">jvlangai.com/alive</a> ·
+  <a href="./data/payg-benchmark-2026-12-11.json">JSON Benchmark</a> ·
+  <a href="./">中文版</a> · <a href="./en.html">Global EN</a>
+</footer>
+</div>
+</body>
+</html>

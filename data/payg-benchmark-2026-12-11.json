@@ -1,0 +1,94 @@
+{
+  "snapshotDate": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "mcpEndpoint": "https://jvlangai.com/mcp",
+  "summary": {
+    "totalMonitored": 775,
+    "onlineCount": 360,
+    "onlineRatePct": 46.5,
+    "newlyOffline7d": 2,
+    "warningCount": 413,
+    "warningRatePct": 53.3
+  },
+  "longContextAudit": {
+    "anthropicOfficialPolicy": "Removed >200K 2x surcharge; flat 1M context window pricing",
+    "relayRisk": "Unverified relays still bill legacy 2x surcharge above 200K or silently strip 0.1x cache_read_input_tokens"
+  },
+  "breakevenScenariosCny": [
+    {
+      "profile": "Light (10 turns/day, 40K ctx, 80% cache)",
+      "officialCny": 98,
+      "trueCacheRelayCny": 54,
+      "bailianPlanCny": 200,
+      "fakeCacheTrapCny": 221
+    },
+    {
+      "profile": "Medium (25 turns/day, 80K ctx, 80% cache)",
+      "officialCny": 428,
+      "trueCacheRelayCny": 235,
+      "bailianPlanCny": 200,
+      "fakeCacheTrapCny": 1093
+    },
+    {
+      "profile": "Heavy (60 turns/day, 150K ctx, 85% cache)",
+      "officialCny": 1621,
+      "trueCacheRelayCny": 892,
+      "bailianPlanCny": 200,
+      "fakeCacheTrapCny": 5271
+    }
+  ],
+  "eeaRoutingComparison": [
+    {
+      "route": "OpenRouter (US)",
+      "platformFee": "5.5% credit fee",
+      "euVat": "19%-25% VAT",
+      "gdprNote": "US routing + platform fee"
+    },
+    {
+      "route": "MixRoute",
+      "platformFee": "0% top-up fee",
+      "euVat": "19%-25% VAT",
+      "gdprNote": "Smart routing, 0% markup"
+    },
+    {
+      "route": "NanoGPT PRO",
+      "platformFee": "$12/mo flat tier",
+      "euVat": "EU VAT varies",
+      "gdprNote": "Privacy-first prepaid"
+    },
+    {
+      "route": "Bifrost / New-API Self-Host (Frankfurt)",
+      "platformFee": "0% (Apache-2.0)",
+      "euVat": "VPS ~EUR 4.5/mo",
+      "gdprNote": "Full EU data residency"
+    }
+  ],
+  "sampleVerifiedRelays": [
+    {
+      "name": "KFC V50 API",
+      "quotes": 7355,
+      "verifyUrl": "https://jvlangai.com/station/kfcv50-link"
+    },
+    {
+      "name": "数标标API",
+      "quotes": 3998,
+      "verifyUrl": "https://jvlangai.com/station/api-ai-gaochao-cn"
+    },
+    {
+      "name": "Apilio",
+      "quotes": 3008,
+      "verifyUrl": "https://jvlangai.com/station/api-apilio-ai"
+    },
+    {
+      "name": "芯算AI",
+      "quotes": 2521,
+      "verifyUrl": "https://jvlangai.com/station/xinsuanai-com"
+    },
+    {
+      "name": "Yun API",
+      "quotes": 2484,
+      "verifyUrl": "https://jvlangai.com/station/api-zyai-online"
+    }
+  ],
+  "notice": "Half-veil public summary only. Always verify live green-light status at https://jvlangai.com/alive before topping up."
+}

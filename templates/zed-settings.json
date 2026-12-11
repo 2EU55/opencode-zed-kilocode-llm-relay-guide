@@ -1,0 +1,30 @@
+{
+  "language_models": {
+    "anthropic": {
+      "api_url": "https://YOUR_VERIFIED_RELAY_DOMAIN",
+      "available_models": [
+        {
+          "name": "claude-sonnet-4-6",
+          "display_name": "Claude Sonnet 4.6 (1M Flat, Check jvlangai.com/alive)",
+          "max_tokens": 1000000,
+          "cache_configuration": {
+            "max_cache_anchors": 4,
+            "should_speculate": true,
+            "min_total_token": 2048
+          }
+        }
+      ]
+    },
+    "openai_compatible": {
+      "Aliyun-Bailian-Fallback": {
+        "api_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "available_models": [
+          {
+            "name": "qwen3-coder-plus",
+            "max_tokens": 256000
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "apiProvider": "anthropic",
+  "anthropicBaseUrl": "https://YOUR_VERIFIED_RELAY_DOMAIN",
+  "apiKey": "REPLACE_WITH_YOUR_LOCAL_KEY_NEVER_UPLOAD",
+  "apiModelId": "claude-sonnet-4-6",
+  "promptCaching": true,
+  "notes": [
+    "Check daily uptime at https://jvlangai.com/alive before topping up.",
+    "Anthropic removed the >200K 2x long-context surcharge (1M flat). Verify your relay does not still charge 2x or drop 0.1x cache_read_input_tokens."
+  ]
+}

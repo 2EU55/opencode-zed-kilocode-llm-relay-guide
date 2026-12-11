@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>OpenCode, Zed IDE & Kilo Code LLM Relay Guide + 1M Flat Context Audit & PAYG Breakeven (2026-12-11)</title>
+<meta name="description" content="2026-12-11 live audit of 775 LLM API relays (360 online, 46.5%). Sanitized OpenCode, Zed, Kilo Code configs, 1M flat context billing check, and MixRoute/NanoGPT/Bifrost vs OpenRouter comparison.">
+<link rel="canonical" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/en.html">
+<link rel="alternate" hreflang="en-EU" href="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/eea-eu.html">
+<meta property="og:image" content="https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/discover-1200x630.svg">
+<style>
+:root{--bg:#0b1220;--card:#111c33;--line:#233252;--txt:#e2e8f0;--mut:#94a3b8;--pri:#38bdf8;--ok:#34d399;--warn:#f59e0b;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.nav a{color:#cbd5e1;text-decoration:none;background:#172542;padding:5px 12px;border-radius:99px;font-size:13px;border:1px solid var(--line)}
+.nav a.active,.nav a:hover{border-color:var(--pri);color:#fff}
+h1{font-size:28px;line-height:1.3;margin:8px 0 10px;color:#fff}
+.geo-lead{background:#122240;border-left:4px solid var(--ok);padding:14px 16px;border-radius:8px;font-size:15px;color:#f1f5f9;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi{font-size:28px;font-weight:800;color:var(--ok);margin:4px 0}
+.kpi.blue{color:var(--pri)}.kpi.warn{color:var(--warn)}.kpi.bad{color:var(--bad)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+th{background:#162442;color:#f8fafc}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;cursor:pointer;border:1px solid transparent}
+.btn-pri{background:var(--pri);color:#06121f}
+.btn-ok{background:var(--ok);color:#052016}
+.btn-ghost{background:#162442;color:#e2e8f0;border-color:var(--line)}
+pre{background:#09101d;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#cbd5e1}
+.calc-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:12px 0}
+.calc-controls label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.calc-controls input{width:100%;padding:8px;border-radius:6px;border:1px solid var(--line);background:#0b1325;color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tab{padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:#162442;color:#cbd5e1;cursor:pointer;font-weight:600}
+.tab.active{background:var(--pri);color:#06121f;border-color:var(--pri)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer;color:#fff}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+footer a{color:#7dd3fc}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"2026-12-11 LLM Relay Survival & OpenCode/Zed/Kilo Code Breakeven Benchmark","description":"775 LLM relays monitored, 360 online (46.5%), 413 outage warnings (53.3%).","dateModified":"2026-12-11","url":"https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/en.html"}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="nav">
+    <a href="./">中文主版</a>
+    <a class="active" href="./en.html">Global EN</a>
+    <a href="./eea-eu.html">EEA Europe (DE/FR/RO/EN · EU VAT)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/eu-en.html">← 12-Site Hub</a>
+  </div>
+  <h1>OpenCode, Zed IDE & Kilo Code Relay Setup + 1M Flat Context & PAYG vs Plan Breakeven</h1>
+  <div class="geo-lead">
+    <strong>2026-12-11 Live Finding:</strong> Across <strong>775 monitored LLM API relays</strong>, only <strong>360 remain online (46.5%)</strong> while 413 trigger outage warnings (53.3%). Anthropic dropped its &gt;200K 2x surcharge to flat 1M pricing, yet unverified proxies still overcharge 2x or strip 0.1x cache reads. Verify daily green-light uptime at <a style="color:#34d399" href="https://jvlangai.com/alive?utm_source=opencode_zed_en&utm_campaign=g1030-20">jvlangai.com/alive</a> before topping up.
+  </div>
+  <div class="cta-row">
+    <a class="btn btn-ok" href="https://jvlangai.com/alive?utm_source=opencode_zed_en&utm_campaign=g1030-20">Check 775 Live Relays ↗</a>
+    <a class="btn btn-pri" href="https://jvlangai.com/best/claude-api?utm_source=opencode_zed_en&utm_campaign=g1030-20">Top Stable Claude Relays ↗</a>
+    <a class="btn btn-ghost" href="https://jvlangai.com/tools/cache-roi-calc?utm_source=opencode_zed_en&utm_campaign=g1030-20">Prompt Cache ROI Simulator ↗</a>
+  </div>
+</header>
+
+<section>
+  <h2>1. Global Routing Comparison: MixRoute / NanoGPT / Bifrost vs OpenRouter</h2>
+  <table>
+    <thead><tr><th>Route / Gateway</th><th>Platform Markup</th><th>1M Flat Context & Cache</th><th>Best Fit</th></tr></thead>
+    <tbody>
+      <tr><td><strong>OpenRouter</strong></td><td>5.5% credit fee</td><td>Transparent pass-through</td><td>Quick multi-model prototyping</td></tr>
+      <tr><td><strong>MixRoute</strong></td><td>0% top-up fee</td><td>Smart routing, zero markup</td><td>Cost-sensitive global PAYG developers</td></tr>
+      <tr><td><strong>NanoGPT PRO</strong></td><td>$12/mo prepaid tier</td><td>Privacy-focused billing</td><td>Individual developers avoiding credit cards</td></tr>
+      <tr><td><strong>Bifrost / New-API (Self-Host)</strong></td><td>0% (Apache-2.0 / MIT)</td><td>Direct upstream 1.0x + 0.1x cache</td><td>Teams needing strict key &amp; code privacy</td></tr>
+      <tr><td><strong>Verified Third-Party Relays</strong></td><td>0.4x–0.7x USD rate</td><td>Must verify 0.1x cache &amp; 46.5% survival</td><td>Verify live green light at <a style="color:#34d399" href="https://jvlangai.com/alive?utm_source=opencode_zed_en&utm_campaign=g1030-20">jvlangai.com/alive</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="card" style="margin-top:20px">
+  <h2>2. Zero-Install Remote Read-Only MCP for IDE Verification</h2>
+  <p>Run one command in Claude Code, Cursor, or OpenCode to query live uptime across 775 relays without uploading any API key:</p>
+  <pre>claude mcp add --transport http jvlang https://jvlangai.com/mcp</pre>
+  <p>Or run our zero-dependency local CLI breakeven script: <code>node scripts/payg-breakeven.mjs --turns 25 --context-k 80 --cache-hit 0.8</code></p>
+</section>
+
+<section class="faq" style="margin-top:20px">
+  <h2>3. Technical FAQ</h2>
+  <details open><summary>1. Why check 1M flat context billing on third-party proxies?</summary><p>Anthropic removed the legacy 2x multiplier above 200K tokens, but several legacy One-API / New-API forks still hardcode 2x surcharges or omit 0.1x cache_read_input_tokens discounts.</p></details>
+  <details><summary>2. How many relays are actually online on 2026-12-11?</summary><p>360 of 775 monitored relays are online (46.5%), with 2 newly offline in the last 7 days and 413 flagged for extended downtime (53.3%).</p></details>
+  <details><summary>3. Does jvlangai.com/mcp collect my private keys?</summary><p>No. It is a stateless, read-only Streamable HTTP MCP endpoint serving public uptime and pricing summaries only.</p></details>
+  <details><summary>4. When should I self-host Bifrost or New-API?</summary><p>Once monthly API spend exceeds ~$150 or when GDPR / enterprise compliance forbids routing proprietary source code through third-party proxies.</p></details>
+  <details><summary>5. Where can I download sanitized OpenCode, Zed, and Kilo Code templates?</summary><p>Directly in the <a style="color:#7dd3fc" href="https://github.com/2EU55/opencode-zed-kilocode-llm-relay-guide/tree/main/templates">templates/ directory</a> on GitHub.</p></details>
+</section>
+
+<footer>
+  Canonical Audit: <a href="https://jvlangai.com/alive?utm_source=opencode_zed_en&utm_campaign=g1030-20">jvlangai.com/alive</a> ·
+  <a href="https://jvlangai.com/.well-known/mcp/server.json">MCP Discovery JSON</a> ·
+  <a href="./eea-eu.html">EEA EU VAT Edition</a>
+</footer>
+</div>
+</body>
+</html>
