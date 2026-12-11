@@ -55,3 +55,4 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 - **GPT-6.2 Astra/Sol vs Gemini 4 Four Tiers 1M-Context Matrix (CSV, CC-BY-4.0):** https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-gpt62-vs-gemini4-four-tier-matrix.csv
 - **Interactive Break-Even Calculator (EN/DE/FR/IT/ES/DK/FI/ZH):** https://2eu55.github.io/ai-api-relay-monitor/coding-plan-vs-api-breakeven-2026-en.html
 - **Interactive GPT-6.2 vs Gemini 4 Matrix (EN/DE/FR/DK/FI/ZH):** https://2eu55.github.io/ai-api-relay-monitor/gpt62-astra-sol-vs-gemini4-4tier-2026-en.html
+- **2026-12-12 Wave 44**: [GPT-6.3 Astra vs Claude Opus 5.5 Coding Cost Calculator (EN/DE/FR/IT/ES/NO/AT/ZH)](https://2eu55.github.io/ai-api-relay-monitor/gpt63-astra-vs-claude55-fable52-coding-cost-2026-en.html) & [1M Budget Flagships vs Gemini 4 Hydrogen](https://2eu55.github.io/ai-api-relay-monitor/glm54-minimaxm4-qwen4-kimi31-vs-gemini4-hydrogen-agent-2026-en.html) (live 776-relay audit: 361 online / 46.5%).
