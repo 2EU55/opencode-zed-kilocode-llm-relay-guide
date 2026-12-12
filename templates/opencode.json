@@ -3,31 +3,24 @@
   "provider": {
     "anthropic-relay": {
       "npm": "@ai-sdk/anthropic",
-      "name": "Verified Claude Relay (check jvlangai.com/alive first)",
+      "name": "Anthropic Relay (check jvlangai.com/alive before top-up)",
       "options": {
-        "baseURL": "https://YOUR_VERIFIED_RELAY_DOMAIN/v1",
+        "baseURL": "https://YOUR_RELAY_DOMAIN/v1",
         "apiKey": "{env:RELAY_ANTHROPIC_API_KEY}"
       },
       "models": {
         "claude-sonnet-4-6": {
-          "name": "Claude Sonnet 4.6 (1M Flat Context, verify 0.1x cache read)",
+          "name": "Claude Sonnet 4.6 (replace with model ID supported by your relay)",
           "limit": {
-            "context": 1000000,
-            "output": 64000
-          }
-        },
-        "claude-opus-5": {
-          "name": "Claude Opus 5 (Architecture & Deep Refactor)",
-          "limit": {
-            "context": 1000000,
+            "context": 200000,
             "output": 64000
           }
         }
       }
     },
-    "aliyun-bailian": {
+    "openai-compatible-fallback": {
       "npm": "@ai-sdk/openai-compatible",
-      "name": "Aliyun Bailian Coding Plan (Compliant Fallback)",
+      "name": "OpenAI-Compatible Fallback (e.g. Official Coding Plan)",
       "options": {
         "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
         "apiKey": "{env:DASHSCOPE_API_KEY}"
