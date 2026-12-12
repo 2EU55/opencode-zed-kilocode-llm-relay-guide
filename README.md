@@ -1,5 +1,9 @@
 # OpenCode / Zed IDE / Kilo Code LLM Relay Setup & PAYG vs Coding Plan Breakeven (2026-12-11)
 
+<!-- JVLANG_W54_SYNC -->
+> **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
+<!-- /JVLANG_W54_SYNC -->
+
 > **2026-12-11 Live Audit (jvlangai.com):** Across **775 monitored AI API relays**, only **360 are online (46.5%)**, 2 went offline this week, and **413 trigger outage warnings (53.3%)**. Anthropic removed the >200K 2x long-context surcharge (1M flat), yet unverified relays still bill 2x or strip 0.1x Prompt Cache reads. Always verify live green-light status at **[https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_opencode_zed&utm_campaign=g1030-20)** before topping up.
 
 ## Live Interactive Pages (100% Zero-Upload)
