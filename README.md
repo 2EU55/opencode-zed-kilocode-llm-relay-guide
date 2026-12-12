@@ -69,3 +69,10 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 - **Zero-Upload Online Tools**: [Config Generator](https://jvlangai.com/tools/config-generator?utm_source=github_readme_w48&utm_campaign=g1030-20) · [Prompt Cache 10% vs 30% Auditor](https://jvlangai.com/tools/cache-roi-calc?utm_source=github_readme_w48&utm_campaign=g1030-20) · [Live 776-Relay Uptime](https://jvlangai.com/alive?utm_source=github_readme_w48&utm_campaign=g1030-20)
 - **Remote Streamable HTTP MCP**: `https://jvlangai.com/mcp` (read-only, zero key upload) · **Open Dataset (CC-BY-4.0)**: [flagship-18-models-2026-12-12.json](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.json)
 <!-- WAVE48_SNAPSHOT_END -->
+
+<!-- JVLANG-LIVE-SYNC-START -->
+> **2026-12-12 Live Benchmark Sync (776 Relays · 356 Online / 45.9%)**:
+> - 🔥 **Gemini 3.8 Flash 20-Day Price Hike & Claude 403 Decouple**: https://jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple
+> - 🔍 **Zero-Upload Relay FX & Multiplier Auditor (1 RMB = 1 USD Trap)**: https://jvlangai.com/tools/relay-rate-auditor
+> - 📊 **GPT-6.3 Astra ($8/$40) & 18 Flagships Live Quotes**: https://jvlangai.com/models/gpt-6-3-astra | **Remote MCP**: `https://jvlangai.com/mcp`
+<!-- JVLANG-LIVE-SYNC-END -->
